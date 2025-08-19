@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Saarthak Srivastava | Resume</title>
+
+  <!-- Fonts & Libraries -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background Canvas -->
+  <canvas id="stars"></canvas>
+  <button id="themeToggle" class="theme-toggle">🌓</button>
+  <div class="scroll-to-top" id="scrollTopBtn"><i class="fas fa-rocket"></i></div>
+
+  <!-- Effects: Rocket and Stars -->
+  <div class="flying-rocket">🚀</div>
+  <div class="shooting-stars">
+    <div class="star"></div>
+    <div class="star"></div>
+    <div class="star"></div>
+  </div>
+
+  <!-- Floating Skill Bubbles -->
+  <!-- 🫧 Floating Skill Bubbles (FIXED) -->
+<div class="skills-left">
+  <span class="bubble" style="left: 20%; bottom: 0%; animation-delay: 0s;">
+    HTML
+    <span class="tooltip">Markup language for creating webpages.</span>
+  </span>
+  <span class="bubble" style="left: 10%; bottom: 20%; animation-delay: 3s;">
+    CSS
+    <span class="tooltip">Used to style HTML elements.</span>
+  </span>
+  <span class="bubble" style="left: 15%; bottom: 40%; animation-delay: 6s;">
+    JavaScript
+    <span class="tooltip">Programming language for web interactions.</span>
+  </span>
+  <span class="bubble" style="left: 25%; bottom: 60%; animation-delay: 9s;">
+    React
+    <span class="tooltip">JS library for building UIs.</span>
+  </span>
+</div>
+
+<div class="skills-right">
+  <span class="bubble" style="right: 20%; bottom: 10%; animation-delay: 1s;">
+    Node.js
+    <span class="tooltip">JS runtime for backend apps.</span>
+  </span>
+  <span class="bubble" style="right: 10%; bottom: 30%; animation-delay: 4s;">
+    MongoDB
+    <span class="tooltip">NoSQL database for scalable apps.</span>
+  </span>
+  <span class="bubble" style="right: 15%; bottom: 50%; animation-delay: 7s;">
+    Git
+    <span class="tooltip">Version control system for tracking code changes.</span>
+  </span>
+  <span class="bubble" style="right: 25%; bottom: 70%; animation-delay: 10s;">
+    Express
+    <span class="tooltip">Backend framework for Node.js.</span>
+  </span>
+</div>
+
+  <!-- Header -->
+  <header class="hero-section">
+    <img src="assets/profile.jpg" alt="Profile" class="profile-pic" />
+    <h1>Saarthak Srivastava</h1>
+    <div class="typing" id="typed"></div>
+
+    <div class="hamburger" id="hamburger">&#9776;</div>
+    <nav id="navbar">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Resume Sections -->
+  <section id="about" data-aos="fade-up">
+    <h2>About Me</h2>
+    <p>I’m a Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning at SRM Institute of Science and Technology. I enjoy building web applications and solving real-world problems through code.</p>
+  </section>
+
+  <section id="skills" data-aos="fade-right">
+    <h2>Skills</h2>
+    <div class="card">Languages: C, C++, Java, Python</div>
+    <div class="card">Web: HTML, CSS, JavaScript, React, Node.js, Express, Tailwind CSS</div>
+    <div class="card">Database & Auth: MongoDB, JWT, BCrypt</div>
+    <div class="card">Tools: Git, GitHub, Netlify, Vercel</div>
+  </section>
+
+  <section id="experience" data-aos="fade-left">
+    <h2>Experience</h2>
+    <div class="card">
+      <h3>Web Intern – Technohacks Solutions</h3>
+      <p>Built responsive user interfaces and a full-featured note-taking app with CRUD operations.</p>
+    </div>
+    <div class="card">
+      <h3>Web Intern – Codesoft</h3>
+      <p>Developed real-world web projects and gained experience in modern front-end tools and deployment.</p>
+    </div>
+  </section>
+
+  <section id="projects" data-aos="fade-up">
+    <h2>Projects</h2>
+    <div class="card"><h3>Project Management Tool</h3><p>Manage tasks using MERN stack with authentication.</p></div>
+    <div class="card"><h3>Online Quiz Maker</h3><p>Custom quiz creation tool with score tracking.</p></div>
+    <div class="card"><h3>Job Board</h3><p>Post and apply for jobs with filters and user roles.</p></div>
+    <div class="card"><h3>E-commerce Website</h3><p>Responsive shop with product pages and cart functionality.</p></div>
+    <div class="card"><h3>Calculator</h3><p>Standard calculator using HTML, CSS, JS.</p></div>
+  </section>
+
+  <section id="education" data-aos="fade-right">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>SRM Institute of Science and Technology</h3>
+      <p>B.Tech in Computer Science Engineering (AI & ML) | CGPA: 8.7</p>
+    </div>
+    <div class="card">
+      <h3>City Montessori School</h3>
+      <p>Class XII: 90% | Class X: 85.17%</p>
+    </div>
+  </section>
+
+  <section id="achievements" data-aos="fade-left">
+    <h2>Achievements</h2>
+    <ul>
+      <li>3rd place in Chemistry Quiz Competition</li>
+      <li>Solved 115+ problems on LeetCode</li>
+      <li>Certified by freeCodeCamp & Coursera</li>
+    </ul>
+  </section>
+
+  <section id="contact" data-aos="zoom-in">
+    <h2>Contact Me</h2>
+    <p><i class="fas fa-envelope"></i> saarthak@gmail.com</p>
+    <p><i class="fas fa-phone"></i> +91 7651854664</p>
+    <p><i class="fab fa-github"></i> <a href="https://github.com/yourgithub" target="_blank">github.com/yourgithub</a></p>
+    <p><i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/yourlinkedin" target="_blank">linkedin.com/in/yourlinkedin</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Saarthak Srivastava</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
